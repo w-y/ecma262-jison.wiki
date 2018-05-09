@@ -8,7 +8,7 @@
 
 1999 [ECMA-262 3.0](https://www.ecma-international.org/publications/files/ECMA-ST-ARCH/ECMA-262,%203rd%20edition,%20December%201999.pdf)
 
-2007 [ECMA-262 4.0](https://www.ecma-international.org/activities/Languages/Language overview.pdf) (未得到支持)
+2007 [ECMA-262 4.0](https://www.ecma-international.org/activities/Languages/Language%20overview.pdf) (未得到支持)
 
 2011 [ECMA-262 5.1](https://www.ecma-international.org/ecma-262/5.1/index.html)
 
